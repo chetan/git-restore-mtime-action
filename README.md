@@ -1,3 +1,5 @@
+
+
 # git-restore-mtime action
 
 A GitHub Workflow Action which restores timestamps of files in the current tree based on their last commit times. Uses the [git-restore-mtime](https://github.com/MestreLion/git-tools) script (v2025.08 release) by [@MestreLion](https://github.com/MestreLion).
@@ -53,7 +55,7 @@ jobs:
       uses: actions/checkout@v4
       with:
         ref: dist
-        # git-restore-mtime-bare uses the ref log to find the correct timestamp
+        # git-restore-mtime uses the ref log to find the correct timestamp
         # for each file. This requires a full git history. The default value (1)
         # creates a shallow checkout.
         fetch-depth: 0
